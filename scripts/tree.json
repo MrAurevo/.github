@@ -3,7 +3,7 @@
   "id": "ai",
   "title": "AI",
   "site": "https://mraurevo.com/#ai",
-  "summary": "7 tools for people who work with AI agents",
+  "summary": "All 7 tools",
   "folders": [
    {
     "name": "app",
@@ -102,13 +102,20 @@
      }
     ]
    }
+  ],
+  "pictures": [
+   {
+    "file": "ai-interact",
+    "link": "https://github.com/MrAurevo/AI-Interact",
+    "alt": "AI-Interact: see what your AI assistants do, check it, undo it, and make them work together"
+   }
   ]
  },
  {
   "id": "windows",
   "title": "Windows",
   "site": "https://mraurevo.com/#windows",
-  "summary": "21 apps, free and open source",
+  "summary": "All 21 apps",
   "folders": [
    {
     "name": "pc-command",
@@ -366,13 +373,25 @@
      }
     ]
    }
+  ],
+  "pictures": [
+   {
+    "file": "dashboard",
+    "link": "https://github.com/MrAurevo/Dashboard",
+    "alt": "Dashboard: your PC at a glance, live"
+   },
+   {
+    "file": "suite",
+    "link": "https://mraurevo.com/#apps",
+    "alt": "PC Command: four toolboxes to look after Windows"
+   }
   ]
  },
  {
   "id": "linux",
   "title": "Linux",
   "site": "https://mraurevo.com/#linux",
-  "summary": "19 apps, all Flatpak",
+  "summary": "All 19 apps",
   "folders": [
    {
     "name": "hubs",
@@ -603,13 +622,25 @@
      }
     ]
    }
+  ],
+  "pictures": [
+   {
+    "file": "linux-dashboard",
+    "link": "https://github.com/MrAurevo/Dashboard-Linux",
+    "alt": "Dashboard for Linux: your Linux PC at a glance, live"
+   },
+   {
+    "file": "linux-command",
+    "link": "https://github.com/MrAurevo/Linux-Command",
+    "alt": "Linux Command: every Linux app on one screen"
+   }
   ]
  },
  {
   "id": "self-hosted",
   "title": "Self-hosted",
   "site": "https://mraurevo.com",
-  "summary": "2 servers",
+  "summary": "Both servers",
   "folders": [
    {
     "name": "servers",
@@ -638,6 +669,7 @@
      }
     ]
    }
-  ]
+  ],
+  "pictures": []
  }
 ]

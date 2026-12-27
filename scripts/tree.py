@@ -75,10 +75,14 @@ def main():
                     (OUT / f"{repo}{suffix}.svg").write_text(picture(width, height, body, app["name"]), encoding="utf-8", newline="\n")
                 html.append(f'<a href="https://github.com/{app["owner"]}/{repo}">{tag("tree/" + repo, "80%", app["name"] + ": " + app["text"])}</a>')
                 html.append(f'<a href="{app["link"]}">{tag(app["badge"], "20%", app["badge_alt"])}</a>')
-        count = section["summary"]
-        blocks.append(f'<details><summary><b>{section["title"]}</b> · {count}</summary><p>{"".join(html)}</p></details>')
+        blocks.append(f'<h2 id="{section["id"]}">{section["title"]}</h2>')
+        pictures = section["pictures"]
+        if pictures:
+            blocks.append("<p>" + "".join(f'<a href="{x["link"]}"><img src="{RAW}{x["file"]}.webp" width="{100 // len(pictures)}%" align="top" '
+                                          f'alt="{escape(x["alt"])}"></a>' for x in pictures) + "</p>")
+        blocks.append(f'<details><summary><b>{section["summary"]}</b></summary><p>{"".join(html)}</p></details>')
     start, end = "<!-- tree -->", "<!-- /tree -->"
-    new = re.sub(f"{start}.*?{end}", lambda _: start + "\n" + "\n".join(blocks) + "\n" + end, text, flags=re.S)
+    new = re.sub(f"{start}.*?{end}", lambda _: start + "\n\n" + "\n\n".join(blocks) + "\n" + end, text, flags=re.S)
     README.write_text(new, encoding="utf-8", newline="\n")
     print(sum(len(f["apps"]) for s in json.loads((ROOT / "scripts" / "tree.json").read_text(encoding="utf-8")) for f in s["folders"]), "apps")
 
