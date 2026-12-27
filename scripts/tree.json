@@ -1,0 +1,643 @@
+[
+ {
+  "id": "ai",
+  "title": "AI",
+  "site": "https://mraurevo.com/#ai",
+  "summary": "7 tools for people who work with AI agents",
+  "folders": [
+   {
+    "name": "app",
+    "apps": [
+     {
+      "repo": "AI-Interact",
+      "name": "AI-Interact",
+      "text": "see, check and undo what your AI assistants do",
+      "emoji": "🤖",
+      "icon": "ai-interact",
+      "link": "https://github.com/MrAurevo/AI-Interact",
+      "badge": "badge-source",
+      "badge_alt": "source",
+      "owner": "MrAurevo"
+     }
+    ]
+   },
+   {
+    "name": "plugin",
+    "apps": [
+     {
+      "repo": "agent-aftercare",
+      "name": "agent-aftercare",
+      "text": "six skills for after the work",
+      "emoji": "🧰",
+      "icon": "",
+      "link": "https://github.com/MrAurevo/agent-aftercare",
+      "badge": "badge-source",
+      "badge_alt": "source",
+      "owner": "MrAurevo"
+     }
+    ]
+   },
+   {
+    "name": "skills",
+    "apps": [
+     {
+      "repo": "agent-did-what",
+      "name": "agent-did-what",
+      "text": "what your AI agent did to your PC",
+      "emoji": "📋",
+      "icon": "",
+      "link": "https://github.com/MrAurevo/agent-did-what",
+      "badge": "badge-source",
+      "badge_alt": "source",
+      "owner": "MrAurevo"
+     },
+     {
+      "repo": "stop-asking-me",
+      "name": "stop-asking-me",
+      "text": "turns your usual answers into rules",
+      "emoji": "🤐",
+      "icon": "",
+      "link": "https://github.com/MrAurevo/stop-asking-me",
+      "badge": "badge-source",
+      "badge_alt": "source",
+      "owner": "MrAurevo"
+     },
+     {
+      "repo": "pc-blame",
+      "name": "pc-blame",
+      "text": "what changed just before your PC broke",
+      "emoji": "🔎",
+      "icon": "",
+      "link": "https://github.com/MrAurevo/pc-blame",
+      "badge": "badge-source",
+      "badge_alt": "source",
+      "owner": "MrAurevo"
+     },
+     {
+      "repo": "if-my-pc-dies",
+      "name": "if-my-pc-dies",
+      "text": "what you would lose if your PC died tonight",
+      "emoji": "💾",
+      "icon": "",
+      "link": "https://github.com/MrAurevo/if-my-pc-dies",
+      "badge": "badge-source",
+      "badge_alt": "source",
+      "owner": "MrAurevo"
+     }
+    ]
+   },
+   {
+    "name": "guide",
+    "apps": [
+     {
+      "repo": "describe-a-voice",
+      "name": "describe-a-voice",
+      "text": "describe a voice, get it, use it offline",
+      "emoji": "🎤",
+      "icon": "",
+      "link": "https://github.com/MrAurevo/describe-a-voice",
+      "badge": "badge-guide",
+      "badge_alt": "guide",
+      "owner": "MrAurevo"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "windows",
+  "title": "Windows",
+  "site": "https://mraurevo.com/#windows",
+  "summary": "21 apps, free and open source",
+  "folders": [
+   {
+    "name": "pc-command",
+    "apps": [
+     {
+      "repo": "Hub-Systeme",
+      "name": "System",
+      "text": "cleanup · disk map · memory · processes · uninstall",
+      "emoji": "💻",
+      "icon": "hub-systeme",
+      "link": "https://github.com/MrAurevo/Hub-Systeme/releases/latest",
+      "badge": "badges/Hub-Systeme",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     },
+     {
+      "repo": "Hub-Reseau",
+      "name": "Network",
+      "text": "firewall · DNS · live connections · Wi-Fi",
+      "emoji": "📡",
+      "icon": "hub-reseau",
+      "link": "https://github.com/MrAurevo/Hub-Reseau/releases/latest",
+      "badge": "badges/Hub-Reseau",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     },
+     {
+      "repo": "Hub-Securite",
+      "name": "Security",
+      "text": "permissions · certificates · Git · Windows audit",
+      "emoji": "🔒",
+      "icon": "hub-securite",
+      "link": "https://github.com/MrAurevo/Hub-Securite/releases/latest",
+      "badge": "badges/Hub-Securite",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     },
+     {
+      "repo": "Hub-Utilitaires",
+      "name": "Utilities",
+      "text": "text · passwords · PDF · archives · images",
+      "emoji": "🧰",
+      "icon": "hub-utilitaires",
+      "link": "https://github.com/MrAurevo/Hub-Utilitaires/releases/latest",
+      "badge": "badges/Hub-Utilitaires",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     }
+    ]
+   },
+   {
+    "name": "everyday",
+    "apps": [
+     {
+      "repo": "Dashboard",
+      "name": "Dashboard",
+      "text": "CPU · GPU · RAM · fans · storage · network, live",
+      "emoji": "📊",
+      "icon": "dashboard",
+      "link": "https://github.com/MrAurevo/Dashboard/releases/latest",
+      "badge": "badges/Dashboard",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     },
+     {
+      "repo": "QrTools",
+      "name": "QrTools",
+      "text": "QR codes, one by one or in batches",
+      "emoji": "📱",
+      "icon": "qrtools",
+      "link": "https://github.com/MrAurevo/QrTools/releases/latest",
+      "badge": "badges/QrTools",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     },
+     {
+      "repo": "UnitConvert",
+      "name": "UnitConvert",
+      "text": "units and currencies, also offline",
+      "emoji": "📐",
+      "icon": "unitconvert",
+      "link": "https://github.com/MrAurevo/UnitConvert/releases/latest",
+      "badge": "badges/UnitConvert",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     },
+     {
+      "repo": "TimeTools",
+      "name": "TimeTools",
+      "text": "timestamps · stopwatch · timers · Pomodoro",
+      "emoji": "⏰",
+      "icon": "timetools",
+      "link": "https://github.com/MrAurevo/TimeTools/releases/latest",
+      "badge": "badges/TimeTools",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     },
+     {
+      "repo": "LocalDock",
+      "name": "LocalDock",
+      "text": "your development servers and open local ports",
+      "emoji": "⚓",
+      "icon": "localdock",
+      "link": "https://github.com/MrAurevo/LocalDock/releases/latest",
+      "badge": "badges/LocalDock",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     },
+     {
+      "repo": "install-receipt",
+      "name": "Install Receipt",
+      "text": "a receipt of what every install really added",
+      "emoji": "🧾",
+      "icon": "install-receipt",
+      "link": "https://github.com/MrAurevo/install-receipt/releases/latest",
+      "badge": "badges/install-receipt",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     }
+    ]
+   },
+   {
+    "name": "privacy",
+    "apps": [
+     {
+      "repo": "PixClean",
+      "name": "PixClean",
+      "text": "removes the location and camera data in photos",
+      "emoji": "📷",
+      "icon": "pixclean",
+      "link": "https://github.com/MrAurevo/PixClean/releases/latest",
+      "badge": "badges/PixClean",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     },
+     {
+      "repo": "LocalCrypt",
+      "name": "LocalCrypt",
+      "text": "encrypts text and files (AES-256-GCM)",
+      "emoji": "🔐",
+      "icon": "localcrypt",
+      "link": "https://github.com/MrAurevo/LocalCrypt/releases/latest",
+      "badge": "badges/LocalCrypt",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     },
+     {
+      "repo": "Canary",
+      "name": "Canary",
+      "text": "bait files that catch ransomware early",
+      "emoji": "🐤",
+      "icon": "canary",
+      "link": "https://github.com/MrAurevo/Canary/releases/latest",
+      "badge": "badges/Canary",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     }
+    ]
+   },
+   {
+    "name": "news",
+    "apps": [
+     {
+      "repo": "PluriView-Releases",
+      "name": "PluriView",
+      "text": "Belgium · France · Luxembourg · EU · world",
+      "emoji": "📰",
+      "icon": "pluriview",
+      "link": "https://github.com/MrAurevo/PluriView-Releases/releases/latest",
+      "badge": "badges/PluriView-Releases",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     },
+     {
+      "repo": "GamingView-Releases",
+      "name": "GamingView",
+      "text": "games · AI · computing · hardware",
+      "emoji": "🎮",
+      "icon": "gamingview",
+      "link": "https://github.com/MrAurevo/GamingView-Releases/releases/latest",
+      "badge": "badges/GamingView-Releases",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     },
+     {
+      "repo": "CryptoView-Releases",
+      "name": "CryptoView",
+      "text": "crypto news and prices",
+      "emoji": "🪙",
+      "icon": "cryptoview",
+      "link": "https://github.com/MrAurevo/CryptoView-Releases/releases/latest",
+      "badge": "badges/CryptoView-Releases",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     }
+    ]
+   },
+   {
+    "name": "games-and-fun",
+    "apps": [
+     {
+      "repo": "GameChangelog",
+      "name": "GameChangelog",
+      "text": "patch notes for your Steam games (unofficial)",
+      "emoji": "📋",
+      "icon": "gamechangelog",
+      "link": "https://github.com/MrAurevo/GameChangelog/releases/latest",
+      "badge": "badges/GameChangelog",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     },
+     {
+      "repo": "SoftTunes",
+      "name": "SoftTunes",
+      "text": "gets Windows ready to play, measures FPS",
+      "emoji": "⚡",
+      "icon": "softtunes",
+      "link": "https://github.com/MrAurevo/SoftTunes/releases/latest",
+      "badge": "badges/SoftTunes",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     },
+     {
+      "repo": "VoidBlob",
+      "name": "VoidBlob",
+      "text": "a desktop blob that reacts to your PC",
+      "emoji": "🫧",
+      "icon": "voidblob",
+      "link": "https://github.com/MrAurevo/VoidBlob/releases/latest",
+      "badge": "badges/VoidBlob",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     },
+     {
+      "repo": "pidtown",
+      "name": "Pidtown",
+      "text": "your PC as a 3D city",
+      "emoji": "🌃",
+      "icon": "",
+      "link": "https://github.com/MrAurevo/pidtown/releases/latest",
+      "badge": "badges/pidtown",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     },
+     {
+      "repo": "overwrapped",
+      "name": "Overwrapped",
+      "text": "a message to unwrap by hand, in the browser",
+      "emoji": "🎁",
+      "icon": "",
+      "link": "https://mraurevo.com/overwrapped/",
+      "badge": "badge-online",
+      "badge_alt": "online",
+      "owner": "MrAurevo"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "linux",
+  "title": "Linux",
+  "site": "https://mraurevo.com/#linux",
+  "summary": "19 apps, all Flatpak",
+  "folders": [
+   {
+    "name": "hubs",
+    "apps": [
+     {
+      "repo": "Hub-Systeme-Linux",
+      "name": "System Hub",
+      "text": "health · processes · packages · disks · logs",
+      "emoji": "💻",
+      "icon": "hub-systeme-linux",
+      "link": "https://github.com/MrAurevo/Hub-Systeme-Linux/releases/latest",
+      "badge": "badges/Hub-Systeme-Linux",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     },
+     {
+      "repo": "Hub-Reseau-Linux",
+      "name": "Network Hub",
+      "text": "interfaces · traffic · local scan · VPN",
+      "emoji": "📡",
+      "icon": "hub-reseau-linux",
+      "link": "https://github.com/MrAurevo/Hub-Reseau-Linux/releases/latest",
+      "badge": "badges/Hub-Reseau-Linux",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     },
+     {
+      "repo": "Hub-Securite-Linux",
+      "name": "Security Hub",
+      "text": "audit · hardening · certificates · permissions",
+      "emoji": "🔒",
+      "icon": "hub-securite-linux",
+      "link": "https://github.com/MrAurevo/Hub-Securite-Linux/releases/latest",
+      "badge": "badges/Hub-Securite-Linux",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     },
+     {
+      "repo": "Hub-Utilitaires-Linux",
+      "name": "Utilities Hub",
+      "text": "search · hashes · PDF · images · disk map",
+      "emoji": "🧰",
+      "icon": "hub-utilitaires-linux",
+      "link": "https://github.com/MrAurevo/Hub-Utilitaires-Linux/releases/latest",
+      "badge": "badges/Hub-Utilitaires-Linux",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     },
+     {
+      "repo": "Hub-Dev-Linux",
+      "name": "Dev Hub",
+      "text": "development servers · ports · JSON · .env",
+      "emoji": "🔧",
+      "icon": "hub-dev-linux",
+      "link": "https://github.com/MrAurevo/Hub-Dev-Linux/releases/latest",
+      "badge": "badges/Hub-Dev-Linux",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     },
+     {
+      "repo": "Linux-Command",
+      "name": "Linux Command",
+      "text": "every Linux app on one screen (optional)",
+      "emoji": "🎛️",
+      "icon": "linux-command",
+      "link": "https://github.com/MrAurevo/Linux-Command/releases/latest",
+      "badge": "badges/Linux-Command",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     }
+    ]
+   },
+   {
+    "name": "everyday",
+    "apps": [
+     {
+      "repo": "Dashboard-Linux",
+      "name": "Dashboard",
+      "text": "CPU · GPU · RAM · disks · network, live",
+      "emoji": "📊",
+      "icon": "dashboard",
+      "link": "https://github.com/MrAurevo/Dashboard-Linux/releases/latest",
+      "badge": "badges/Dashboard-Linux",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     },
+     {
+      "repo": "linux-flatpak-releases",
+      "name": "Crypto Tracker",
+      "text": "your crypto portfolio: gains · charts · alerts",
+      "emoji": "📈",
+      "icon": "crypto-tracker",
+      "link": "https://github.com/Mr-Aurevo-X/linux-flatpak-releases/releases/latest",
+      "badge": "badges/linux-flatpak-releases",
+      "badge_alt": "latest version",
+      "owner": "Mr-Aurevo-X"
+     },
+     {
+      "repo": "Forge-Linux",
+      "name": "Forge",
+      "text": "extract · split · SHA-256",
+      "emoji": "📦",
+      "icon": "forge",
+      "link": "https://github.com/MrAurevo/Forge-Linux/releases/latest",
+      "badge": "badges/Forge-Linux",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     },
+     {
+      "repo": "Relay-Linux",
+      "name": "Relay",
+      "text": "rsync profiles with a dry run",
+      "emoji": "🔁",
+      "icon": "relay",
+      "link": "https://github.com/MrAurevo/Relay-Linux/releases/latest",
+      "badge": "badges/Relay-Linux",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     }
+    ]
+   },
+   {
+    "name": "news",
+    "apps": [
+     {
+      "repo": "PluriView-Linux",
+      "name": "PluriView",
+      "text": "Belgium · France · Luxembourg · EU · world",
+      "emoji": "📰",
+      "icon": "pluriview",
+      "link": "https://github.com/MrAurevo/PluriView-Linux/releases/latest",
+      "badge": "badges/PluriView-Linux",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     },
+     {
+      "repo": "GamingView-Linux",
+      "name": "GamingView",
+      "text": "games · AI · computing · hardware",
+      "emoji": "🎮",
+      "icon": "gamingview",
+      "link": "https://github.com/MrAurevo/GamingView-Linux/releases/latest",
+      "badge": "badges/GamingView-Linux",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     },
+     {
+      "repo": "CryptoView-Linux",
+      "name": "CryptoView",
+      "text": "crypto news and prices",
+      "emoji": "🪙",
+      "icon": "cryptoview",
+      "link": "https://github.com/MrAurevo/CryptoView-Linux/releases/latest",
+      "badge": "badges/CryptoView-Linux",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     }
+    ]
+   },
+   {
+    "name": "steam-and-proton",
+    "apps": [
+     {
+      "repo": "Diskloom-Linux",
+      "name": "Diskloom",
+      "text": "disk use per Steam game and Proton prefix",
+      "emoji": "💽",
+      "icon": "diskloom",
+      "link": "https://github.com/MrAurevo/Diskloom-Linux/releases/latest",
+      "badge": "badges/Diskloom-Linux",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     },
+     {
+      "repo": "Patchroll-Linux",
+      "name": "Patchroll",
+      "text": "patch notes for your Steam library",
+      "emoji": "📜",
+      "icon": "patchroll",
+      "link": "https://github.com/MrAurevo/Patchroll-Linux/releases/latest",
+      "badge": "badges/Patchroll-Linux",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     },
+     {
+      "repo": "Primer-Linux",
+      "name": "Primer",
+      "text": "Proton launch options per game",
+      "emoji": "🎚️",
+      "icon": "primer",
+      "link": "https://github.com/MrAurevo/Primer-Linux/releases/latest",
+      "badge": "badges/Primer-Linux",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     },
+     {
+      "repo": "Runspill-Linux",
+      "name": "Runspill",
+      "text": "Steam and Proton logs · temperatures · ping",
+      "emoji": "🌡️",
+      "icon": "runspill",
+      "link": "https://github.com/MrAurevo/Runspill-Linux/releases/latest",
+      "badge": "badges/Runspill-Linux",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     },
+     {
+      "repo": "Slagbin-Linux",
+      "name": "Slagbin",
+      "text": "shader caches and orphan Proton prefixes",
+      "emoji": "🧹",
+      "icon": "slagbin",
+      "link": "https://github.com/MrAurevo/Slagbin-Linux/releases/latest",
+      "badge": "badges/Slagbin-Linux",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     },
+     {
+      "repo": "Vault-Linux",
+      "name": "Vault",
+      "text": "game save backups with snapshots",
+      "emoji": "💾",
+      "icon": "vault",
+      "link": "https://github.com/MrAurevo/Vault-Linux/releases/latest",
+      "badge": "badges/Vault-Linux",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "self-hosted",
+  "title": "Self-hosted",
+  "site": "https://mraurevo.com",
+  "summary": "2 servers",
+  "folders": [
+   {
+    "name": "servers",
+    "apps": [
+     {
+      "repo": "Mr-X-Sentinel",
+      "name": "Mr-X-Sentinel",
+      "text": "a Discord protection bot with a web dashboard",
+      "emoji": "👮",
+      "icon": "mr-x-sentinel",
+      "link": "https://github.com/MrAurevo/Mr-X-Sentinel/releases/latest",
+      "badge": "badges/Mr-X-Sentinel",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     },
+     {
+      "repo": "FakeVPS",
+      "name": "FakeVPS",
+      "text": "a fake Ubuntu server on your Linux PC, to rehearse",
+      "emoji": "🖥️",
+      "icon": "",
+      "link": "https://github.com/MrAurevo/FakeVPS/releases/latest",
+      "badge": "badges/FakeVPS",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     }
+    ]
+   }
+  ]
+ }
+]

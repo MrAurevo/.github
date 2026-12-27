@@ -29,27 +29,35 @@ def latest(owner, repo):
     return "v" + tag.lstrip("v")
 
 
-def svg(text):
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="54" height="20" role="img" aria-label="{text}"><title>{text}</title>'
-            '<rect width="54" height="20" fill="#f0b45a"/><text x="27" y="14" fill="#333" '
-            f'font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11" text-anchor="middle">{text}</text></svg>\n')
+def svg(text, width=168, height=34):
+    """The right end of a line of the tree (see tree.py): a gold label on the same background."""
+    x = (width - 64) / 2
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" width="{width}" height="{height}" role="img" aria-label="{text}">'
+            f'<rect width="{width}" height="{height}" fill="#1a0f18"/><rect x="{x}" y="{height / 2 - 11}" width="64" height="22" rx="11" fill="#f0b45a"/>'
+            f'<text x="{width / 2}" y="{height / 2 + 4.5}" fill="#1c1009" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="12" '
+            f'text-anchor="middle">{text}</text></svg>\n')
+
+
+def write(path, text):
+    path.write_text(svg(text), encoding="utf-8", newline="\n")
+    path.with_name(path.stem + "-m.svg").write_text(svg(text, 84, 40), encoding="utf-8", newline="\n")
 
 
 def main():
     # Each picture sits inside the link to its releases, which also gives the account (MrAurevo or Mr-Aurevo-X).
-    link = r'github\.com/([A-Za-z0-9-]+)/([A-Za-z0-9._-]+)/releases/latest"><img src="[^"]*img/badges/\2\.svg"'
+    link = r'github\.com/([A-Za-z0-9-]+)/([A-Za-z0-9._-]+)/releases/latest"><picture><source [^>]*img/badges/\2-m\.svg"'
     repos = sorted(set(re.findall(link, README.read_text(encoding="utf-8"))))
     OUT.mkdir(parents=True, exist_ok=True)
     kept = 0
     for owner, repo in repos:
         path = OUT / f"{repo}.svg"
         try:
-            path.write_text(svg(latest(owner, repo)), encoding="utf-8", newline="\n")
+            write(path, latest(owner, repo))
         except Exception as error:
             kept += 1
             print(f"{repo}: kept the old picture ({type(error).__name__})")
             if not path.exists():
-                path.write_text(svg("release"), encoding="utf-8", newline="\n")
+                write(path, "release")
     print(f"{len(repos)} apps, {kept} not updated")
     return 1 if repos and kept == len(repos) else 0
 
