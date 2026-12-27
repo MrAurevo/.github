@@ -80,7 +80,7 @@ def main():
         if pictures:
             blocks.append("<p>" + "".join(f'<a href="{x["link"]}"><img src="{RAW}{x["file"]}.webp" width="{100 // len(pictures)}%" align="top" '
                                           f'alt="{escape(x["alt"])}"></a>' for x in pictures) + "</p>")
-        blocks.append(f'<details><summary><b>{section["summary"]}</b></summary><p>{"".join(html)}</p></details>')
+        blocks.append(f'<details open><summary><b>{section["summary"]}</b></summary><p>{"".join(html)}</p></details>')
     start, end = "<!-- tree -->", "<!-- /tree -->"
     new = re.sub(f"{start}.*?{end}", lambda _: start + "\n\n" + "\n\n".join(blocks) + "\n" + end, text, flags=re.S)
     README.write_text(new, encoding="utf-8", newline="\n")
