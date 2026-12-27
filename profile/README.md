@@ -92,7 +92,8 @@
 <h2>Good to know</h2>
 
 <details><summary><b>How do I install an app?</b></summary><p>Open its page, go to <b>Releases</b>, and download the installer (on Linux, copy the commands). The number next to each name is the latest version.</p></details>
-<details><summary><b>Windows shows a warning. Is that normal?</b></summary><p>Yes. The installers are not signed, because a certificate is paid every year. SmartScreen may show a warning the first time. The source code is there if you want to check.</p></details>
+<details><summary><b>Windows shows a warning. Is that normal?</b></summary><p>Yes. The installers are not signed, because a certificate is paid every year. SmartScreen may show a warning the first time, and an antivirus may flag an app by mistake. Download only from the releases here, compare the SHA-256 with the one published there, and do not run the file if it differs. Never turn off your antivirus for it. The source code is there if you want to check.</p></details>
+<details><summary><b>Is there a warranty?</b></summary><p>No. Everything is provided as is, without warranty of any kind, and you use it at your own risk. To the extent permitted by law, the author is not liable for any damage or loss of data. Only the repositories and releases of MrAurevo are official: the author is not responsible for copies, modified versions or downloads offered anywhere else.</p></details>
 <details><summary><b>Who writes the code?</b></summary><p>AI does. A human has the ideas, tests every app and decides when it ships.</p></details>
 <details><summary><b>And Linux?</b></summary><p>The Linux apps are in the <b>Linux</b> section above. They are Flatpaks: each release page has the commands to copy and paste.</p></details>
 <details><summary><b>I found a bug.</b></summary><p>Open an issue on the page of the app. French and English are both fine.</p></details>
