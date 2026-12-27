@@ -115,7 +115,7 @@
   "id": "windows",
   "title": "Windows",
   "site": "https://mraurevo.com/#windows",
-  "summary": "All 21 apps",
+  "summary": "All 22 apps",
   "folders": [
    {
     "name": "pc-command",
@@ -161,6 +161,17 @@
       "icon": "hub-utilitaires",
       "link": "https://github.com/MrAurevo/Hub-Utilitaires/releases/latest",
       "badge": "badges/Hub-Utilitaires",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     },
+     {
+      "repo": "PC-Command",
+      "name": "PC Command",
+      "text": "every Windows app on one screen (optional)",
+      "emoji": "🎛️",
+      "icon": "pc-command",
+      "link": "https://github.com/MrAurevo/PC-Command/releases/latest",
+      "badge": "badges/PC-Command",
       "badge_alt": "latest version",
       "owner": "MrAurevo"
      }
