@@ -1,75 +1,7 @@
 <p align="center"><a href="https://mraurevo.com"><img src="https://raw.githubusercontent.com/MrAurevo/.github/main/profile/banner.jpg" width="100%" alt="Mr-Aurevo. Free apps for Windows and Linux. Made with AI, tested by a human."></a></p>
 
-<p align="center"><b><a href="https://mraurevo.com">Website</a></b> · <a href="https://www.youtube.com/@MrAurevoYT">YouTube</a> · <a href="https://www.tiktok.com/@mraurevo">TikTok</a> · <a href="https://discord.com/users/406891052516114442">Discord</a> · <a href="https://github.com/Mr-Aurevo-X#user-content-linux">Linux apps</a></p>
+<p><img src="https://raw.githubusercontent.com/MrAurevo/.github/main/profile/img/chat.svg" width="100%" alt="AI: The app is finished. It works perfectly. Human: Did you open it? AI: The code is beautiful. Human: That is not what I asked. AI: Fixed. 214 lines changed. Human: It was one button. AI: It is a very good button now. Human: OK. Ship it."></p>
 
-Free desktop apps that run on your own PC. No account, no telemetry, and the source code is open.
+<p><a href="https://github.com/Mr-Aurevo-X/AI-Interact"><img src="https://raw.githubusercontent.com/MrAurevo/.github/main/profile/img/ai-interact.webp" width="100%" align="top" alt="AI-Interact: see what your AI assistants do, check it, undo it, and make them work together"></a><a href="https://github.com/Mr-Aurevo-X/Dashboard"><img src="https://raw.githubusercontent.com/MrAurevo/.github/main/profile/img/dashboard.webp" width="50%" align="top" alt="Dashboard: your PC at a glance, live"></a><a href="https://mraurevo.com/#apps"><img src="https://raw.githubusercontent.com/MrAurevo/.github/main/profile/img/suite.webp" width="50%" align="top" alt="PC Command: four toolboxes to look after Windows"></a><a href="https://github.com/Mr-Aurevo-X/PixClean"><img src="https://raw.githubusercontent.com/MrAurevo/.github/main/profile/img/pixclean.webp" width="33.33%" align="top" alt="PixClean: photos that tell nothing"></a><a href="https://github.com/Mr-Aurevo-X/LocalCrypt"><img src="https://raw.githubusercontent.com/MrAurevo/.github/main/profile/img/localcrypt.webp" width="33.33%" align="top" alt="LocalCrypt: files nobody else opens"></a><a href="https://github.com/Mr-Aurevo-X/SoftTunes"><img src="https://raw.githubusercontent.com/MrAurevo/.github/main/profile/img/softtunes.webp" width="33.33%" align="top" alt="SoftTunes: Windows, ready to play"></a><a href="https://mraurevo.com"><img src="https://raw.githubusercontent.com/MrAurevo/.github/main/profile/img/windows.webp" width="50%" align="top" alt="All the Windows apps"></a><a href="https://github.com/Mr-Aurevo-X#user-content-linux"><img src="https://raw.githubusercontent.com/MrAurevo/.github/main/profile/img/linux.webp" width="50%" align="top" alt="All the Linux apps"></a><a href="https://mraurevo.com"><img src="https://raw.githubusercontent.com/MrAurevo/.github/main/profile/img/website.webp" width="25%" align="top" alt="Website"></a><a href="https://www.youtube.com/@MrAurevoYT"><img src="https://raw.githubusercontent.com/MrAurevo/.github/main/profile/img/youtube.webp" width="25%" align="top" alt="YouTube"></a><a href="https://www.tiktok.com/@mraurevo"><img src="https://raw.githubusercontent.com/MrAurevo/.github/main/profile/img/tiktok.webp" width="25%" align="top" alt="TikTok"></a><a href="https://discord.com/users/406891052516114442"><img src="https://raw.githubusercontent.com/MrAurevo/.github/main/profile/img/discord.webp" width="25%" align="top" alt="Discord"></a></p>
 
-## Windows apps
-
-| App | What it does | Download |
-|---|---|---|
-| **[Dashboard](https://github.com/Mr-Aurevo-X/Dashboard)** | Processor, graphics card, memory, fans, storage and network, live. | [<img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/Dashboard?style=flat-square&label=&color=b3261e" alt="latest version">](https://github.com/Mr-Aurevo-X/Dashboard/releases/latest) |
-| **[PC Command System](https://github.com/Mr-Aurevo-X/Hub-Systeme)** | Cleanup, disk map, memory, processes and clean uninstall. | [<img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/Hub-Systeme?style=flat-square&label=&color=b3261e" alt="latest version">](https://github.com/Mr-Aurevo-X/Hub-Systeme/releases/latest) |
-| **[PC Command Network](https://github.com/Mr-Aurevo-X/Hub-Reseau)** | Firewall, DNS, live connections, traffic alerts and Wi-Fi profiles. | [<img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/Hub-Reseau?style=flat-square&label=&color=b3261e" alt="latest version">](https://github.com/Mr-Aurevo-X/Hub-Reseau/releases/latest) |
-| **[PC Command Security](https://github.com/Mr-Aurevo-X/Hub-Securite)** | File permissions, certificates, Git repositories and a Windows audit. Not an antivirus. | [<img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/Hub-Securite?style=flat-square&label=&color=b3261e" alt="latest version">](https://github.com/Mr-Aurevo-X/Hub-Securite/releases/latest) |
-| **[PC Command Utilities](https://github.com/Mr-Aurevo-X/Hub-Utilitaires)** | Text, clipboard, passwords, PDF, archives, batch rename and images. | [<img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/Hub-Utilitaires?style=flat-square&label=&color=b3261e" alt="latest version">](https://github.com/Mr-Aurevo-X/Hub-Utilitaires/releases/latest) |
-
-### Everyday tools
-
-| App | What it does | Download |
-|---|---|---|
-| **[QrTools](https://github.com/Mr-Aurevo-X/QrTools)** | QR codes for text, links, Wi-Fi and contacts, one by one or in batches. | [<img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/QrTools?style=flat-square&label=&color=b3261e" alt="latest version">](https://github.com/Mr-Aurevo-X/QrTools/releases/latest) |
-| **[UnitConvert](https://github.com/Mr-Aurevo-X/UnitConvert)** | Units and currencies, with European Central Bank rates kept for offline use. | [<img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/UnitConvert?style=flat-square&label=&color=b3261e" alt="latest version">](https://github.com/Mr-Aurevo-X/UnitConvert/releases/latest) |
-| **[TimeTools](https://github.com/Mr-Aurevo-X/TimeTools)** | Timestamp converter, stopwatch with laps, timers and Pomodoro. | [<img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/TimeTools?style=flat-square&label=&color=b3261e" alt="latest version">](https://github.com/Mr-Aurevo-X/TimeTools/releases/latest) |
-| **[LocalDock](https://github.com/Mr-Aurevo-X/LocalDock)** | Starts and stops your development servers, and shows every open local port. | [<img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/LocalDock?style=flat-square&label=&color=b3261e" alt="latest version">](https://github.com/Mr-Aurevo-X/LocalDock/releases/latest) |
-
-### Privacy
-
-| App | What it does | Download |
-|---|---|---|
-| **[PixClean](https://github.com/Mr-Aurevo-X/PixClean)** | Removes the location and camera data hidden in your photos, without touching the image. | [<img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/PixClean?style=flat-square&label=&color=b3261e" alt="latest version">](https://github.com/Mr-Aurevo-X/PixClean/releases/latest) |
-| **[LocalCrypt](https://github.com/Mr-Aurevo-X/LocalCrypt)** | Encrypts text and files with AES-256-GCM, and keeps your keys in an encrypted vault. | [<img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/LocalCrypt?style=flat-square&label=&color=b3261e" alt="latest version">](https://github.com/Mr-Aurevo-X/LocalCrypt/releases/latest) |
-
-### News
-
-| App | What it does | Download |
-|---|---|---|
-| **[PluriView](https://github.com/Mr-Aurevo-X/PluriView-Releases)** | News from Belgium, France, Luxembourg, the EU and the world, grouped by story. | [<img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/PluriView-Releases?style=flat-square&label=&color=b3261e" alt="latest version">](https://github.com/Mr-Aurevo-X/PluriView-Releases/releases/latest) |
-| **[GamingView](https://github.com/Mr-Aurevo-X/GamingView-Releases)** | A daily digest of games, AI, computing and hardware news. | [<img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/GamingView-Releases?style=flat-square&label=&color=b3261e" alt="latest version">](https://github.com/Mr-Aurevo-X/GamingView-Releases/releases/latest) |
-| **[CryptoView](https://github.com/Mr-Aurevo-X/CryptoView-Releases)** | Crypto news and prices in one local reader. | [<img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/CryptoView-Releases?style=flat-square&label=&color=b3261e" alt="latest version">](https://github.com/Mr-Aurevo-X/CryptoView-Releases/releases/latest) |
-
-### Games and fun
-
-| App | What it does | Download |
-|---|---|---|
-| **[GameChangelog](https://github.com/Mr-Aurevo-X/GameChangelog)** | Patch notes and server status for your Steam games. | [<img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/GameChangelog?style=flat-square&label=&color=b3261e" alt="latest version">](https://github.com/Mr-Aurevo-X/GameChangelog/releases/latest) |
-| **[SoftTunes](https://github.com/Mr-Aurevo-X/SoftTunes)** | Gets Windows ready for a game session and measures FPS. Every change can be undone. | [<img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/SoftTunes?style=flat-square&label=&color=b3261e" alt="latest version">](https://github.com/Mr-Aurevo-X/SoftTunes/releases/latest) |
-| **[VoidBlob](https://github.com/Mr-Aurevo-X/VoidBlob)** | A little blob on your desktop that reacts to your PC's memory, processor and disk. | [<img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/VoidBlob?style=flat-square&label=&color=b3261e" alt="latest version">](https://github.com/Mr-Aurevo-X/VoidBlob/releases/latest) |
-
-The installers are not signed, so Windows SmartScreen may show a warning. Most releases include a `SHA256SUMS.txt` file to check your download.
-
-## For people who work with AI
-
-- **[AI-Interact](https://github.com/Mr-Aurevo-X/AI-Interact)**: See what your AI assistants do, check it, undo it, and make them work together. For Claude Code, Codex and others. Source code only for now.
-- **[agent-aftercare](https://github.com/Mr-Aurevo-X/agent-aftercare)**: Six skills for after the work: what the AI did, what it forgot, how to undo it.
-- **[pc-blame](https://github.com/Mr-Aurevo-X/pc-blame)**: Finds what changed just before your PC started to misbehave.
-- **[if-my-pc-dies](https://github.com/Mr-Aurevo-X/if-my-pc-dies)**: Lists what you would lose if your PC died tonight.
-- **[describe-a-voice](https://github.com/Mr-Aurevo-X/describe-a-voice)**: Describe a voice in words, get it, and make it speak offline.
-- **[AI Brain](https://github.com/Mr-Aurevo-X/ai-brain-visualizer)**: A live 3D view of what your coding agents are doing.
-
-## Small projects
-
-- **[Install Receipt](https://github.com/Mr-Aurevo-X/install-receipt)**: A receipt after every install: what the program really added to your PC.
-- **[Pidtown](https://github.com/Mr-Aurevo-X/pidtown)**: Your PC as a 3D city, where every running program is a building.
-- **[Overwrapped](https://github.com/Mr-Aurevo-X/overwrapped)**: Send a message that has to be unwrapped by hand, in the browser.
-- **[Mr-X-Sentinel](https://github.com/Mr-Aurevo-X/Mr-X-Sentinel)**: A Discord protection bot you host yourself, with a web dashboard.
-
-## How they are made
-
-AI writes the code. A human brings the ideas, tries every app on a real PC and decides when it is ready.
-
-Found a bug or have an idea? Open an issue in the repository of the app. Please report security problems from its **Security** tab.
-
-## Support
-
-The apps are free and stay free. If one of them helps you, you can [send a crypto donation](https://mraurevo.com/#support). It is optional and unlocks nothing.
+<p align="center">Free, no account, no telemetry, open source. <a href="https://mraurevo.com/#support">Support the work</a></p>
