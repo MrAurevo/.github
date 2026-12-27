@@ -1,6 +1,6 @@
-<p align="center"><a href="https://mraurevo.github.io"><img src="https://raw.githubusercontent.com/MrAurevo/.github/main/profile/banner.jpg" width="100%" alt="Mr-Aurevo. Free apps for Windows and Linux. Made with AI, tested by a human."></a></p>
+<p align="center"><a href="https://mraurevo.com"><img src="https://raw.githubusercontent.com/MrAurevo/.github/main/profile/banner.jpg" width="100%" alt="Mr-Aurevo. Free apps for Windows and Linux. Made with AI, tested by a human."></a></p>
 
-<p align="center"><b><a href="https://mraurevo.github.io">Website</a></b> · <a href="https://www.youtube.com/@MrAurevoYT">YouTube</a> · <a href="https://www.tiktok.com/@mraurevo">TikTok</a> · <a href="https://discord.com/users/406891052516114442">Discord</a> · <a href="https://github.com/Mr-Aurevo-X#user-content-linux">Linux apps</a></p>
+<p align="center"><b><a href="https://mraurevo.com">Website</a></b> · <a href="https://www.youtube.com/@MrAurevoYT">YouTube</a> · <a href="https://www.tiktok.com/@mraurevo">TikTok</a> · <a href="https://discord.com/users/406891052516114442">Discord</a> · <a href="https://github.com/Mr-Aurevo-X#user-content-linux">Linux apps</a></p>
 
 Free desktop apps that run on your own PC. No account, no telemetry, and the source code is open.
 
@@ -72,4 +72,4 @@ Found a bug or have an idea? Open an issue in the repository of the app. Please 
 
 ## Support
 
-The apps are free and stay free. If one of them helps you, you can [send a crypto donation](https://mraurevo.github.io/#support). It is optional and unlocks nothing.
+The apps are free and stay free. If one of them helps you, you can [send a crypto donation](https://mraurevo.com/#support). It is optional and unlocks nothing.
