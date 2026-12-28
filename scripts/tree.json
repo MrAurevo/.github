@@ -165,13 +165,13 @@
       "owner": "MrAurevo"
      },
      {
-      "repo": "LocalDock",
+      "repo": "Hub-Dev",
       "name": "Dev",
       "text": "development servers · ports · JSON · .env",
       "emoji": "⚓",
       "icon": "localdock",
-      "link": "https://github.com/MrAurevo/LocalDock/releases/latest",
-      "badge": "badges/LocalDock",
+      "link": "https://github.com/MrAurevo/Hub-Dev/releases/latest",
+      "badge": "badges/Hub-Dev",
       "badge_alt": "latest version",
       "owner": "MrAurevo"
      },
