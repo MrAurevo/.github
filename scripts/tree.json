@@ -165,6 +165,17 @@
       "owner": "MrAurevo"
      },
      {
+      "repo": "LocalDock",
+      "name": "Dev",
+      "text": "development servers · ports · JSON · .env",
+      "emoji": "⚓",
+      "icon": "localdock",
+      "link": "https://github.com/MrAurevo/LocalDock/releases/latest",
+      "badge": "badges/LocalDock",
+      "badge_alt": "latest version",
+      "owner": "MrAurevo"
+     },
+     {
       "repo": "PC-Command",
       "name": "PC Command",
       "text": "every Windows app on one screen (optional)",
@@ -221,17 +232,6 @@
       "icon": "timetools",
       "link": "https://github.com/MrAurevo/TimeTools/releases/latest",
       "badge": "badges/TimeTools",
-      "badge_alt": "latest version",
-      "owner": "MrAurevo"
-     },
-     {
-      "repo": "LocalDock",
-      "name": "Hub Dev",
-      "text": "dev servers, open ports and small text tools",
-      "emoji": "⚓",
-      "icon": "localdock",
-      "link": "https://github.com/MrAurevo/LocalDock/releases/latest",
-      "badge": "badges/LocalDock",
       "badge_alt": "latest version",
       "owner": "MrAurevo"
      },
@@ -394,7 +394,7 @@
    {
     "file": "suite",
     "link": "https://mraurevo.com/#apps",
-    "alt": "PC Command: four toolboxes to look after Windows"
+    "alt": "PC Command: five toolboxes to look after Windows"
    }
   ]
  },
