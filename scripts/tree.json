@@ -226,8 +226,8 @@
      },
      {
       "repo": "LocalDock",
-      "name": "LocalDock",
-      "text": "your development servers and open local ports",
+      "name": "Hub Dev",
+      "text": "dev servers, open ports and small text tools",
       "emoji": "⚓",
       "icon": "localdock",
       "link": "https://github.com/MrAurevo/LocalDock/releases/latest",
