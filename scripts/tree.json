@@ -3,7 +3,7 @@
   "id": "ai",
   "title": "AI",
   "site": "https://mraurevo.com/#ai",
-  "summary": "All 7 tools",
+  "summary": "All 8 tools",
   "folders": [
    {
     "name": "app",
@@ -17,6 +17,23 @@
       "link": "https://github.com/MrAurevo/AI-Interact",
       "badge": "badge-source",
       "badge_alt": "source",
+      "owner": "MrAurevo"
+     }
+    ]
+   },
+   {
+    "name": "web",
+    "apps": [
+     {
+      "repo": "mix-my-ui",
+      "name": "Mix My UI",
+      "text": "mix a look from 170,000 styles, copy it into your AI",
+      "emoji": "🎨",
+      "icon": "mix-my-ui",
+      "page": "https://mraurevo.com/mix-my-ui/",
+      "link": "https://mraurevo.com/mix-my-ui/",
+      "badge": "badge-online",
+      "badge_alt": "online",
       "owner": "MrAurevo"
      }
     ]

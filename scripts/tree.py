@@ -104,7 +104,8 @@ def main():
                     if not suffix:
                         body += f'<text x="250" y="{height / 2 + 5}" font-size="14.5" fill="{SOFT}">{escape(app["text"])}</text>'
                     (OUT / f"{repo}{suffix}.svg").write_text(picture(width, height, body, app["name"]), encoding="utf-8", newline="\n")
-                html.append(f'<a href="https://github.com/{app["owner"]}/{repo}">{tag("tree/" + repo, "80%", app["name"] + ": " + app["text"])}</a>')
+                page = app.get("page", f'https://github.com/{app["owner"]}/{repo}')  # a web tool opens directly
+                html.append(f'<a href="{page}">{tag("tree/" + repo, "80%", app["name"] + ": " + app["text"])}</a>')
                 html.append(f'<a href="{app["link"]}">{tag(app["badge"], "20%", app["badge_alt"])}</a>')
         blocks.append(f'<h2 id="{section["id"]}">{section["title"]}</h2>')
         pictures = section["pictures"]
